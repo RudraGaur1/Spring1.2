@@ -1,0 +1,17 @@
+package com.rudra.Springvdo11;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;  
+
+
+public class Lab11 {
+    public static void main(String[] args){
+        ApplicationContext ctx= new AnnotationConfigApplicationContext(JTCAppConfig.class);
+        System.out.println("Container is Ready......");
+        Hello h1=(Hello) ctx.getBean("hello");
+        h1.showHello();
+        
+    }
+
+}
+   
